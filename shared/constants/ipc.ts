@@ -1,0 +1,66 @@
+/** Every IPC channel in the app. The main process only answers channels listed here. */
+export const IPC = {
+  appInfo: 'app:info',
+  settingsGetAll: 'settings:get-all',
+  settingsSet: 'settings:set',
+  settingsChanged: 'settings:changed',
+  profilesList: 'profiles:list',
+  profilesCreate: 'profiles:create',
+  profilesActivate: 'profiles:activate',
+  profilesRename: 'profiles:rename',
+  profilesDelete: 'profiles:delete',
+  windowMinimize: 'window:minimize',
+  windowToggleMaximize: 'window:toggle-maximize',
+  windowClose: 'window:close',
+
+  stateGet: 'state:get',
+  stateChanged: 'state:changed',
+  renderPatch: 'render:patch',
+  renderPreset: 'render:preset',
+  renderPause: 'render:pause',
+
+  wallpaperPick: 'wallpaper:pick',
+  wallpaperList: 'wallpaper:list',
+  wallpaperActivate: 'wallpaper:activate',
+  wallpaperRemove: 'wallpaper:remove',
+  wallpaperThumb: 'wallpaper:thumbnail',
+  wallpaperStatus: 'wallpaper:status',
+  wallpaperSetEnabled: 'wallpaper:set-enabled',
+  wallpaperRestore: 'wallpaper:restore-original',
+  wallpaperStatusChanged: 'wallpaper:status-changed',
+
+  videoStart: 'video:start',
+  videoControl: 'video:control',
+  videoFrame: 'video:frame',
+  videoError: 'video:error',
+
+  widgetsCreate: 'widgets:create',
+  widgetsUpdate: 'widgets:update',
+  widgetsLayout: 'widgets:layout',
+  widgetsDuplicate: 'widgets:duplicate',
+  widgetsRemove: 'widgets:remove',
+  customList: 'custom:list',
+  customSave: 'custom:save',
+  customRemove: 'custom:remove',
+  customPermissions: 'custom:permissions',
+
+  themesList: 'themes:list',
+  themesApply: 'themes:apply',
+  themesSave: 'themes:save',
+  themesDelete: 'themes:delete',
+
+  systemSnapshot: 'system:snapshot',
+  systemGet: 'system:get',
+  systemDisplays: 'system:displays',
+  systemGpu: 'system:gpu',
+
+  sdkFetch: 'sdk:fetch',
+  sdkFsRead: 'sdk:fs-read',
+  sdkFsWrite: 'sdk:fs-write',
+  sdkFsList: 'sdk:fs-list',
+
+  dataExport: 'data:export',
+  dataImport: 'data:import',
+  perfReport: 'perf:report',
+  audioCapture: 'audio:capture'
+} as const;

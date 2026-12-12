@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2023"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "types": ["node"],
+    "strict": true,
+    "noUnusedLocals": true,
+    "noFallthroughCasesInSwitch": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "paths": { "@shared/*": ["./shared/*"] }
+  },
+  "include": ["desktop/main/**/*.ts", "desktop/preload/**/*.ts", "shared/**/*.ts", "engines/**/*.ts", "widgets/**/*.ts", "tests/**/*.ts"],
+  "exclude": ["**/*.web.ts", "**/*.web.tsx"]
+}

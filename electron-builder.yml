@@ -1,0 +1,27 @@
+appId: com.asciilive.app
+productName: ASCII LIVE
+directories:
+  output: release
+  buildResources: build-resources
+files:
+  - dist/**/*
+  - package.json
+# The prebuilt Win32 wallpaper host is shipped next to the app (resources/native/).
+extraResources:
+  - from: native/windows-wallpaper-host/build/ascii-live-wallpaper-host.exe
+    to: native/ascii-live-wallpaper-host.exe
+asarUnpack:
+  - node_modules/better-sqlite3/**
+  - node_modules/ffmpeg-static/**
+npmRebuild: true
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  perMachine: false
+  include: build-resources/installer.nsh
+  # Uninstall removes ASCII LIVE's own files and restores the original wallpaper; user data is kept unless the user deletes it.
+  deleteAppDataOnUninstall: false
